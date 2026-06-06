@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PaulyRoom - Homepage</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="homepage">
+    <div id="maintenancePage" class="maintenance-page" style="display: none;">
+        <div class="maintenance-container">
+            <div class="maintenance-content">
+                <h1>Under Maintenance</h1>
+                <p>We're making PaulyRoom even better!</p>
+                <div class="maintenance-heads">
+                    <div class="happy-head"></div>
+                    <div class="happy-head"></div>
+                    <div class="happy-head"></div>
+                    <div class="happy-head"></div>
+                    <div class="happy-head"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-left">
+            <h1 class="logo">PAULYROOM</h1>
+            <ul class="nav-menu">
+                <li><a href="#" onclick="loadPage('home')">Home</a></li>
+                <li><a href="#" onclick="loadPage('discover')">Discover</a></li>
+                <li><a href="#" onclick="loadPage('catalog')">Catalog</a></li>
+                <li><a href="#" onclick="loadPage('develop')">Develop</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <input type="text" class="search-box" id="playerSearch" placeholder="Search players...">
+            <div class="user-menu">
+                <span id="username" class="username">Player</span>
+                <button class="btn-profile" onclick="loadPage('profile')">Profile</button>
+                <button class="btn-logout" onclick="logout()">LOG OUT</button>
+                <button id="maintenanceBtn" class="btn-maintenance" onclick="toggleMaintenance()" style="display: none;">MAINTENANCE</button>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="sidebar">
+        <ul class="sidebar-menu">
+            <li><a href="#" onclick="loadPage('profile')">Profile</a></li>
+            <li><a href="#" onclick="loadPage('avatar')">Avatar</a></li>
+            <li><a href="#" onclick="loadPage('inventory')">Inventory</a></li>
+            <li><a href="#" onclick="loadPage('friends')">Friends</a></li>
+            <li><a href="#" onclick="loadPage('chat')">Global Chat</a></li>
+            <li class="divider"></li>
+            <li><a href="#" onclick="loadPage('settings')">Settings</a></li>
+        </ul>
+    </div>
+    
+    <div class="main-content" id="mainContent">
+    </div>
+    
+    <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.0.0/firebase-realtime-database.js"></script>
+    <script src="firebase-config.js"></script>
+    <script src="auth.js"></script>
+    <script src="homepage.js"></script>
+</body>
+</html>
